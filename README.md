@@ -201,7 +201,11 @@ json
 - [ ] Smooth animations (60fps)
 - [ ] No console errors
 
-## 7. File Structure
+## 7. 🚀 Live Demo
+
+🔗 Live Site: https://shopmax-store.netlify.app/
+
+## 8. File Structure
 
 ```
 e-commerce-amazon-clone/
@@ -232,7 +236,3 @@ e-commerce-amazon-clone/
 │       └── helpers.js
 └── public/
     └── favicon.ico
-
-🚀 Live Demo
-
-🔗 Live Site: https://shopmax-store.netlify.app/
