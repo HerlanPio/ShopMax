@@ -232,3 +232,7 @@ e-commerce-amazon-clone/
 │       └── helpers.js
 └── public/
     └── favicon.ico
+
+🚀 Live Demo
+
+🔗 Live Site: https://shopmax-store.netlify.app/
